@@ -1,0 +1,20 @@
+{
+  "name": "lovely_numpy",
+  "package": "lovely-numpy",
+  "version": "1.0.0",
+  "title": "مكتبة lovely_numpy — مكتبة lovely_numpy للغة APL للغة APL",
+  "description": "مكتبة lovely_numpy للغة APL. كلمات عربية للغة APL تلف حزمة lovely_numpy.",
+  "entry": "lovely_numpy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "lovely-numpy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "lovely_numpy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-lovely_numpy"
+}
